@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700;900&amp;family=Manrope:wght@400;600;800&amp;family=Epilogue:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#262626",
+              "tertiary-fixed": "#e5fe00",
+              "secondary-fixed": "#ffc69a",
+              "surface-container-low": "#131313",
+              "on-error": "#490013",
+              "on-tertiary-fixed-variant": "#5f6a00",
+              "on-primary-fixed-variant": "#610001",
+              "on-tertiary-fixed": "#444c00",
+              "on-secondary": "#442100",
+              "tertiary": "#f7ffba",
+              "surface-container": "#1a1919",
+              "error-dim": "#d73357",
+              "surface-container-lowest": "#000000",
+              "on-error-container": "#ffb2b9",
+              "surface-bright": "#2c2c2c",
+              "primary": "#ff8e7e",
+              "on-tertiary": "#5a6500",
+              "surface-variant": "#262626",
+              "tertiary-dim": "#d8ef00",
+              "on-surface-variant": "#adaaaa",
+              "primary-container": "#ff7764",
+              "primary-dim": "#e41f16",
+              "secondary-fixed-dim": "#ffb375",
+              "on-background": "#ffffff",
+              "on-secondary-fixed-variant": "#7c4100",
+              "inverse-primary": "#c10003",
+              "secondary-dim": "#ed8200",
+              "error": "#ff6e84",
+              "on-secondary-fixed": "#532a00",
+              "primary-fixed-dim": "#ff5b48",
+              "on-primary-fixed": "#000000",
+              "error-container": "#a70138",
+              "on-primary-container": "#4f0000",
+              "surface": "#0e0e0e",
+              "inverse-on-surface": "#565555",
+              "primary-fixed": "#ff7764",
+              "tertiary-fixed-dim": "#d8ef00",
+              "background": "#0e0e0e",
+              "outline": "#767575",
+              "surface-tint": "#ff8e7e",
+              "inverse-surface": "#fcf9f8",
+              "on-tertiary-container": "#525c00",
+              "surface-dim": "#0e0e0e",
+              "on-secondary-container": "#fff6f1",
+              "tertiary-container": "#e0f800",
+              "secondary-container": "#904d00",
+              "on-primary": "#650001",
+              "on-surface": "#ffffff",
+              "surface-container-high": "#201f1f",
+              "secondary": "#fd8b00",
+              "outline-variant": "#484847"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Epilogue"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .foil-texture {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+        }
+        .text-glow {
+            text-shadow: 0 0 12px rgba(255, 142, 126, 0.5);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar Navigation -->
+<header class="bg-[#0e0e0e] fixed top-0 z-50 w-full bg-gradient-to-b from-[#262626] to-[#0e0e0e]">
+<div class="flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ff8e7e] transition-transform active:scale-90" data-icon="menu">menu</span>
+<h1 class="text-2xl font-black tracking-tighter text-[#ff8e7e] drop-shadow-[0_0_8px_rgba(255,142,126,0.6)] font-headline uppercase">ZAUCE</h1>
+</div>
+<button class="bg-primary text-on-primary px-4 py-2 font-headline font-black tracking-tighter uppercase text-xs transition-transform active:scale-90">
+                ORDER NOW
+            </button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-16 pb-20 overflow-x-hidden">
+<!-- Hero Section -->
+<section class="relative min-h-[751px] flex flex-col justify-end px-6 pb-12 overflow-hidden bg-surface-container-lowest">
+<div class="absolute inset-0 foil-texture pointer-events-none"></div>
+<!-- Pizza Image with Smoke/Steam effect simulated via radial gradients -->
+<div class="absolute top-0 left-0 w-full h-full z-0">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<img class="w-full h-full object-cover grayscale-[20%] brightness-[60%] contrast-[120%]" data-alt="dramatic close-up of a rustic pizza with melting cheese and spicy toppings emerging from a pitch black smoky background with orange embers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvafbP89frU3o46w4HI0b1Zg3DApWTjq49idcE0_ljuNzeLI0p0-EHoRSHvP4YPHfJY4-x_xKDKzu6J79h2z9wjMTQ41WeLSoODiDwzxVJPrpgQF1lA6eLJnWtbyHOUqObEznd1SH4YxZZ0GfyzSUaORbCVeasVsv_by_rtPlRzfkTQeY7ZteqgXqgI_VxvZ9pvSO4jytOdb8TKjz1fkA1F7LK75DSJL4EDWWLmC2py9RPm2M-ZriVdf7styANJYX-P8a6bCCNtYM"/>
+</div>
+<!-- Content -->
+<div class="relative z-20 space-y-4">
+<div class="inline-block bg-tertiary text-on-tertiary px-3 py-1 font-label font-black text-[10px] uppercase tracking-widest -rotate-3 mb-2">
+                    FRESH FROM TANDOOR
+                </div>
+<h2 class="font-headline font-black text-5xl leading-tight tracking-tighter uppercase">
+                    Oye! ZAUCE naal <br/>
+<span class="text-primary text-glow">taste vich blast!</span>
+</h2>
+<p class="font-body text-lg text-on-surface-variant font-semibold max-w-[80%] leading-snug">
+                    Jadon bhukh lage… bas ZAUCE yaad aave!
+                </p>
+<div class="pt-4">
+<button class="w-full bg-gradient-to-r from-primary to-primary-dim text-on-primary py-5 font-headline font-black text-xl uppercase tracking-widest shadow-[0_0_25px_rgba(255,142,126,0.4)] active:scale-95 transition-transform">
+                        Hun Order Kar!
+                    </button>
+</div>
+</div>
+</section>
+<!-- Menu Bento Section -->
+<section class="py-14 px-6 bg-surface">
+<div class="flex justify-between items-end mb-10">
+<h3 class="font-headline font-black text-3xl uppercase tracking-tighter">Sadi <br/><span class="text-secondary">Specialty</span></h3>
+<span class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase mb-1">Scroll to spice up</span>
+</div>
+<div class="grid grid-cols-1 gap-14">
+<!-- Tikka Thunder -->
+<div class="relative group">
+<div class="absolute -top-4 right-4 z-30 bg-primary text-on-primary font-label text-[10px] font-black px-4 py-1 rotate-6 shadow-xl">HOT</div>
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover grayscale-[10%] group-hover:scale-105 transition-transform duration-700" data-alt="gourmet tikka pizza with charred crust and vibrant red spices on a dark slate background with steam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPJUf4UsDTaJfM24nynHdWxBnQIWrmJQaL4Lz0y_N83TVWPbYhMK7hHnFO1BX875ISLk2pP46UWGiS_OK4CROrPUlq1gUoiqEvczUjo1bRm4alPTnlANOLeIYj3-x5379BoPTkFy4NHYsDMqu3KKMe5GCNecWRvWbxUVJ_3cb0KXrW-kpt3QHoNI0eZJOEqs-wJTwmxNEtClrk9kB2a_9rC_xjahz5FDd89Y1xsqPF7o4lRk9n43ojjQ47vBhxJRAQfc4JhWEoOwM"/>
+</div>
+<div class="mt-6 space-y-1">
+<h4 class="font-headline font-black text-2xl uppercase text-primary">Tikka Thunder ZAUCE</h4>
+<p class="font-body text-on-surface-variant text-sm italic">“Desi masala, full power wala!”</p>
+</div>
+</div>
+<!-- Malai Boti Melt -->
+<div class="relative group">
+<div class="absolute -top-4 left-4 z-30 bg-tertiary text-on-tertiary font-label text-[10px] font-black px-4 py-1 -rotate-3 shadow-xl">DESI SWAG</div>
+<div class="aspect-[4/3] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover grayscale-[10%] group-hover:scale-105 transition-transform duration-700" data-alt="creamy white sauce pizza with tender chicken chunks and green herbs on a dark matte background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJvBjDvHPIxnl_GQZ3WyPWB4JFUk5hCalmtTEEFeWwP34S6zwVWesQJEYApqg7mxxoX5i43hvPaFC2718AV_iM0gutrhapWb06S34VR2ntFP-sZRY8PynQCphks4Br6pqz7hQfwu-cuPfgUHipFzWG5P5aOTPN0u0fMOnkkP---pan_2SkN1rlgl4zHO_gHQe_YPkDm7_vfq6EgTOalVlgZx8kikxbMFGmNOUPa6Ldt28POLOA6PxNaHThVAqrTokH8mu4sPrkRyI"/>
+</div>
+<div class="mt-6 space-y-1">
+<h4 class="font-headline font-black text-2xl uppercase text-tertiary">Malai Boti Melt</h4>
+<p class="font-body text-on-surface-variant text-sm italic">“Soft, creamy te dil le jaan wala!”</p>
+</div>
+</div>
+<!-- Bento Row for Smaller Items -->
+<div class="grid grid-cols-2 gap-6">
+<div class="space-y-4">
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img class="w-full h-full object-cover brightness-75" data-alt="colorful fajita pizza with bell peppers and chicken on a black background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdz_bk-6q7g3_5RJF5HYYR12riL9tC9IwSfbIgN6AkiIvJ3uVgfgdqjB9WHPeqmE_lE4FLegsOg8uch6T1_9WJUnq32k1rtv9M_ZyHI2DvtOu_bILHX0MN_BUvqpMhh_nJL7jho11jRSfo5uxE64XiRQoUgF6h9Sc_yfmUPIt9z0jvH5beXLFy4gg38kTyRSIx0urRa3PiDGaQIgkl4SQkUOCwrLZsjxaXdCPCBjHND5Hb0-nrYMtT1zDkez2tWNbJPfcxY35Hgn8"/>
+</div>
+<h4 class="font-headline font-black text-base uppercase leading-tight">Fajita Fire <br/><span class="text-secondary">Feast</span></h4>
+</div>
+<div class="space-y-4">
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img class="w-full h-full object-cover brightness-75" data-alt="fully loaded supreme pizza with multiple toppings on a dark surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEqX_i0VqU-aqW2Ri7KbRqSaejSAJbL_6cgZ9MiFZDwDLwFurYbO6KFBtkCMSXcP4Dk9S3HWAsozOy54uk0meWxeBvuGKk7MhdAy8w8_ngNTiOGVpmATZDJcMeuLR9-7iWWUSfdmyn705l8aMW4O3UMa9PLqSjMxK0jzsjmic1gaXQyJuGIcuxBYnME1LakTPvYqoEFeF5HGyeI2R4tbWLMIrmtz_sYrsQq0L_tmeNXw2ay0XJrMFuxJ0OA0FmdYYq_yD0Sjd3UxA"/>
+</div>
+<h4 class="font-headline font-black text-base uppercase leading-tight">Supreme <br/><span class="text-primary">Lahore Loaded</span></h4>
+</div>
+</div>
+<!-- Andhera Special -->
+<div class="relative bg-surface-container-highest p-8 border-l-4 border-primary">
+<div class="flex flex-col gap-4">
+<div class="bg-black text-white w-fit px-3 py-1 font-label text-[10px] tracking-[0.2em] mb-2 uppercase">Signature Edition</div>
+<h4 class="font-headline font-black text-4xl uppercase text-white leading-none">Andhera Special</h4>
+<p class="font-body text-primary text-lg font-bold italic">“Naam dark, taste spark!”</p>
+<div class="mt-4 w-full h-[1px] bg-outline-variant opacity-30"></div>
+<p class="text-xs text-on-surface-variant uppercase font-label tracking-widest pt-2">Charcoal Dough • Black Garlic • Smoked Cheese</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Offers Section -->
+<section class="py-14 px-6 bg-surface-container-low space-y-8">
+<div class="bg-primary-container p-6 relative overflow-hidden">
+<div class="absolute -right-10 -bottom-10 opacity-10">
+<span class="material-symbols-outlined text-[120px]" data-icon="local_offer">local_offer</span>
+</div>
+<h5 class="font-headline font-black text-4xl text-on-primary-container leading-none uppercase">Buy 1 Get 1 <br/> Aj hi le ja!</h5>
+<p class="font-label font-bold text-on-primary-container mt-4 uppercase tracking-tighter">Valid until Midnight</p>
+</div>
+<div class="bg-secondary p-6 relative overflow-hidden">
+<div class="absolute -left-6 -top-6 opacity-20 rotate-12">
+<span class="material-symbols-outlined text-[80px] text-white" data-icon="school">school</span>
+</div>
+<h5 class="font-headline font-black text-3xl text-on-secondary leading-none uppercase">Student deal – <br/> jeb friendly, <br/> taste heavy!</h5>
+<p class="font-label font-bold text-on-secondary mt-4 uppercase tracking-tighter underline">Show Student ID &amp; Save 30%</p>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-20 px-8 bg-black relative">
+<div class="absolute inset-0 foil-texture pointer-events-none"></div>
+<div class="relative z-10 text-center space-y-8">
+<h3 class="font-headline font-black text-5xl text-[#ff8e7e] tracking-tighter uppercase drop-shadow-xl">ZAUCE <br/> IS HEART.</h3>
+<p class="font-body text-xl font-medium leading-relaxed text-gray-300 italic">
+                    “ZAUCE sirf pizza nahi… ik desi emotion ae. Tandoor di heat, street di beat te taste jo seedha dil tak jaave!”
+                </p>
+<div class="flex justify-center gap-4">
+<div class="w-12 h-1 bg-primary"></div>
+<div class="w-12 h-1 bg-secondary"></div>
+<div class="w-12 h-1 bg-tertiary"></div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-14 px-6 bg-surface">
+<div class="grid grid-cols-1 gap-6">
+<div class="p-6 bg-surface-container-high border-b-2 border-primary rotate-1">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="format_quote">format_quote</span>
+<p class="font-headline font-black text-2xl uppercase italic">“Bhai scene hi change ho gaya!”</p>
+<p class="font-label text-xs uppercase tracking-widest text-on-surface-variant mt-4">— Jutt from Gulberg</p>
+</div>
+<div class="p-6 bg-surface-container-high border-b-2 border-tertiary -rotate-1">
+<span class="material-symbols-outlined text-tertiary mb-4" data-icon="format_quote">format_quote</span>
+<p class="font-headline font-black text-2xl uppercase italic">“ZAUCE khaya te hor kuch yaad hi nahi!”</p>
+<p class="font-label text-xs uppercase tracking-widest text-on-surface-variant mt-4">— Pizza Lover 99</p>
+</div>
+</div>
+</section>
+<!-- Contact & Location -->
+<section class="py-14 px-6 bg-surface-container-lowest">
+<h3 class="font-headline font-black text-3xl uppercase tracking-tighter mb-8">Visit <span class="text-primary">Basecamp</span></h3>
+<div class="w-full aspect-video bg-surface-container-highest mb-8 grayscale hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="abstract stylized map of lahore pakistan in dark night mode colors with neon highlights" data-location="Lahore, Pakistan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjf1CxPIxLDDfdGOoW8LDgfLKlFRBGml4gLJVVRjKgS6E_DmI8zhUqVWFQ-qnBy3zlzBTNaQzruG3NH-V1Uy-O8aGsZp7464ejRkOaQ9ou9dWqnE4gOf6H4kfG6fKA_Z2EitYoAyPvN43YMoCnZr3d93WM689GLbrXyHapuyDhJP9XNXPuYKCnvPOGYKKiGycbgNDLgA07b8hN75ihKVYr2TwqzcHqOH80boZvI9gNQYPUCBSOhzxWaPA0YKXVMPaeqxKFIYMQufs"/>
+</div>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<p class="font-body font-bold text-sm uppercase">Shop #4, M.M. Alam Road, Lahore</p>
+</div>
+<button class="w-full bg-[#25D366] text-black py-4 flex justify-center items-center gap-3 font-headline font-black text-lg uppercase active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="chat" data-weight="fill">chat</span>
+                    WhatsApp Order
+                </button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#000000] border-t-4 border-[#262626] w-full py-12 px-8 flex flex-col gap-8 items-center text-center">
+<h1 class="text-[#ff8e7e] font-black text-2xl font-headline tracking-tighter uppercase">ZAUCE</h1>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-space-grotesk uppercase text-xs tracking-[0.2em] text-gray-600 hover:text-[#f7ffba] transition-all" href="#">INSTAGRAM</a>
+<a class="font-space-grotesk uppercase text-xs tracking-[0.2em] text-gray-600 hover:text-[#f7ffba] transition-all" href="#">TIKTOK</a>
+<a class="font-space-grotesk uppercase text-xs tracking-[0.2em] text-gray-600 hover:text-[#f7ffba] transition-all" href="#">CONTACT</a>
+<a class="font-space-grotesk uppercase text-xs tracking-[0.2em] text-gray-600 hover:text-[#f7ffba] transition-all" href="#">LEGAL</a>
+</div>
+<p class="font-space-grotesk uppercase text-[10px] tracking-[0.2em] text-gray-700">
+                © 2024 ZAUCE PIZZA. INDUSTRIAL TANDOOR BRUTALISM.
+            </p>
+</footer>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-4 bg-[#0e0e0e] border-t border-[#262626] z-50 shadow-[0_-4px_20px_rgba(0,0,0,0.8)]">
+<div class="flex flex-col items-center justify-center text-[#ff8e7e] scale-110">
+<span class="material-symbols-outlined" data-icon="restaurant_menu">restaurant_menu</span>
+<span class="font-epilogue text-[10px] uppercase font-bold tracking-widest mt-1">Menu</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-500 hover:text-[#f7ffba]">
+<span class="material-symbols-outlined" data-icon="local_offer">local_offer</span>
+<span class="font-epilogue text-[10px] uppercase font-bold tracking-widest mt-1">Deals</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-500 hover:text-[#f7ffba]">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<span class="font-epilogue text-[10px] uppercase font-bold tracking-widest mt-1">Track</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-500 hover:text-[#f7ffba]">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-epilogue text-[10px] uppercase font-bold tracking-widest mt-1">Cart</span>
+</div>
+</nav>
+</body></html>
